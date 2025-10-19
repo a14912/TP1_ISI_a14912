@@ -1,0 +1,9 @@
+id;tipo;potencia
+E2;Ar Condicionado;
+E2;Ar Condicionado;
+E2;Ar Condicionado;350
+E2;ar condicionado;350
+E2;Ar Condicionado;350
+E2;Ar Condicionado;350
+E2;Ar Condicionado;350
+E2;arcondicionado;350

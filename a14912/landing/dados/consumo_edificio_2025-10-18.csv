@@ -1,0 +1,81 @@
+Data;Hora;Edificio;Equipamento;Consumo_kWh
+18-10-2025;09h00;; Iluminacao ;7.3
+19-10-2025;14:00; Edificio_B ;ARCONDICIONADO;11,6
+19-10-2025;15:00; Edifício_A ;Iluminacao;6.5
+17-10-2025;11:00;EDIFICIO_C;iluminacao;6,0
+18-10-2025;11h00;edifício_a; Iluminacao ;5,6
+17-10-2025;12:00;Edificio_C;COMPUTADORES;8.8 kWh
+16-10-2025;15:00;edifício_a;iluminacao;-15.9
+17-10-2025;09:00;Edificio_A;iluminacao;-8.0
+18-10-2025;17:00;Edificio_C;COMPUTADORES;null
+19-10-2025;17:00;EDIFÍCIO_A;Computadores;3.7
+19-10-2025;10:00; Edificio_C ;Iluminacao;15,3
+17-10-2025;11:00;; Iluminacao ;14,9
+18-10-2025;11:00; Edificio_B ; ArCondicionado ;11.8
+17-10-2025;14h00;Edificio_C; Computadores ;17,5
+18-10-2025;09h00;Edificio_C;ArCondicionado;13.0
+17-10-2025;08:00;; Iluminacao ;15.4
+18-10-2025;13:00;edifício_a;computadores;17.8
+19-10-2025;13:00; Edificio_C ;ILUMINACAO;15.3
+19-10-2025;16:00;EDIFÍCIO_A;Iluminacao;7.4
+17-10-2025;16:00;Edificio_A;ARCONDICIONADO;N/A
+16-10-2025;17:00; Edificio_C ;ARCONDICIONADO;N/A
+19-10-2025;12:00; Edificio_C ;COMPUTADORES;11.2
+17-10-2025;13h00;EDIFICIO_C;arcondicionado;5.8
+17-10-2025;14:00;Edificio_A;Computadores;15.4
+19-10-2025;10:00;edificio_c;COMPUTADORES;16.9
+17-10-2025;09:00;EDIFICIO_B;Iluminacao;9.8
+16-10-2025;14h00;Edificio_B;arcondicionado;15.2
+17-10-2025;08:00; Edificio_B ;ILUMINACAO;10,2
+19-10-2025;09:00;;ArCondicionado;14.3
+19-10-2025;16:00;Edificio_B;arcondicionado;17.6
+16-10-2025;17:00;Edificio_C;ArCondicionado;-6.3
+18-10-2025;09:00;Edificio_C; Iluminacao ;13.3
+18-10-2025;16:00;Edificio_C;ArCondicionado;11.0
+16-10-2025;14:00;Edificio_B;computadores;4.7
+19-10-2025;16h00;EDIFÍCIO_A; ArCondicionado ;11.3
+19-10-2025;10:00;edificio_c;ArCondicionado;10.1
+17-10-2025;10:00; Edificio_B ; Iluminacao ;6.8
+16-10-2025;10:00;Edificio_C;Computadores;11.3 kWh
+19-10-2025;09:00;EDIFICIO_C;iluminacao;15.7
+18-10-2025;15h00;Edificio_A;Computadores;
+19-10-2025;11h00;Edificio_C;ILUMINACAO;null
+16-10-2025;10:00; Edificio_B ;arcondicionado;10.7
+18-10-2025;11:00; Edifício_A ;ILUMINACAO;-17.8
+17-10-2025;09:00;Edificio_C; Computadores ;8.9
+16-10-2025;12:00;EDIFÍCIO_A; ArCondicionado ;5.8
+18-10-2025;11:00;Edificio_B;computadores;null
+19-10-2025;09:00;edificio_c;COMPUTADORES;9.9
+16-10-2025;15:00;Edificio_B;Iluminacao;4.2
+18-10-2025;14:00; Edificio_C ;computadores;9.7
+17-10-2025;15:00; Edifício_A ; Iluminacao ;11.6
+19-10-2025;15:00;EDIFICIO_C;Computadores;4.6
+16-10-2025;12h00;Edificio_A;COMPUTADORES;4.2
+16-10-2025;08:00;EDIFÍCIO_A;computadores;9.3 kWh
+17-10-2025;09h00;Edifício_A;Iluminacao;14.0
+16-10-2025;08:00; Edifício_A ;Iluminacao;13.2 kWh
+19-10-2025;16:00; Edificio_C ;Iluminacao;12,9
+19-10-2025;08:00;edifício_a;ArCondicionado;3.6
+16-10-2025;09:00;Edificio_A;ArCondicionado;4.0
+17-10-2025;15:00;Edificio_C;arcondicionado;8.8
+19-10-2025;16:00;edificio_c; Computadores ;10.8
+17-10-2025;13:00;Edificio_C;Iluminacao;17.4
+19-10-2025;08:00;EDIFICIO_B; ArCondicionado ;14.2 kWh
+19-10-2025;12:00;Edificio_C;ArCondicionado;15.6
+16-10-2025;17:00;edificio_b;arcondicionado;
+18-10-2025;13:00;edificio_b;ArCondicionado;16.1
+17-10-2025;16:00;EDIFICIO_B;computadores;null
+19-10-2025;11h00;Edificio_B;ARCONDICIONADO;N/A
+18-10-2025;09:00;edificio_c;ILUMINACAO;17.9
+16-10-2025;14:00;edificio_c;Computadores;
+17-10-2025;08h00;EDIFICIO_C; Iluminacao ;null
+18-10-2025;17:00;EDIFÍCIO_A; ArCondicionado ;17.4
+16-10-2025;09:00;;Iluminacao;9,8
+17-10-2025;13:00; Edificio_C ;ILUMINACAO;13.0
+17-10-2025;10:00; Edifício_A ;ArCondicionado;17.7
+19-10-2025;17:00;Edificio_A;Iluminacao;N/A
+19-10-2025;09h00; Edifício_A ;Iluminacao;16.0
+19-10-2025;14:00;Edificio_A;Computadores;
+19-10-2025;13:00;edificio_b;iluminacao;15.0
+17-10-2025;08:00;Edificio_C;iluminacao;8,2
+18-10-2025;16:00;Edificio_C; Iluminacao ;11.5 kWh

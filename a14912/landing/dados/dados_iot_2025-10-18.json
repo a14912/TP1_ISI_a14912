@@ -1,0 +1,352 @@
+[
+  {
+    "sensor_id": "S1",
+    "local": " Edificio_B ",
+    "temperatura": 23.5,
+    "humidade": 50.2,
+    "timestamp": "16-10-2025 11:00"
+  },
+  {
+    "sensor_id": "S2",
+    "local": "Edificio_B",
+    "temperatura": 22.2,
+    "humidade": 35.1,
+    "timestamp": "16-10-2025 13:00"
+  },
+  {
+    "sensor_id": "S2",
+    "local": "EDIFICIO_B",
+    "temperatura": 24.0,
+    "humidade": 61.3,
+    "timestamp": "17-10-2025 17:00"
+  },
+  {
+    "sensor_id": "S04",
+    "local": " Edifício_A ",
+    "temperatura": 26.4,
+    "humidade": 49.4,
+    "timestamp": "18-10-2025 12:00"
+  },
+  {
+    "sensor_id": "S03",
+    "local": "Edifício_A",
+    "temperatura": "26,8",
+    "humidade": "50.7%",
+    "timestamp": "16-10-2025 16:00"
+  },
+  {
+    "sensor_id": "S03",
+    "local": " Edificio_B ",
+    "temperatura": 20.4,
+    "humidade": 44.7,
+    "timestamp": "18-10-2025 17:00"
+  },
+  {
+    "sensor_id": "S2",
+    "local": "edifício_a",
+    "temperatura": 21.0,
+    "humidade": 44.8,
+    "timestamp": "18-10-2025 15:00"
+  },
+  {
+    "sensor_id": "S2",
+    "local": "Edificio_C",
+    "temperatura": "21,2",
+    "humidade": 52.0,
+    "timestamp": "18-10-2025 12:00"
+  },
+  {
+    "sensor_id": "S6",
+    "local": "Edifício_A",
+    "temperatura": 21.4,
+    "humidade": 36.8,
+    "timestamp": "16-10-2025 17:00"
+  },
+  {
+    "sensor_id": "S2",
+    "local": "Edificio_A",
+    "temperatura": 18.7,
+    "humidade": 53.5,
+    "timestamp": "18-10-2025 15:00"
+  },
+  {
+    "sensor_id": "S2",
+    "local": "Edificio_C",
+    "temperatura": 28.0,
+    "humidade": "36.7%",
+    "timestamp": "19-10-2025 10:00"
+  },
+  {
+    "sensor_id": "S03",
+    "local": "edificio_c",
+    "temperatura": 27.9,
+    "humidade": 42.2,
+    "timestamp": "18-10-2025 16:00"
+  },
+  {
+    "sensor_id": "S1",
+    "local": " Edifício_A ",
+    "temperatura": 26.2,
+    "humidade": 51.8,
+    "timestamp": "17-10-2025 14:00"
+  },
+  {
+    "sensor_id": "S04",
+    "local": "Edificio_B",
+    "temperatura": 22.3,
+    "humidade": 40.5,
+    "timestamp": "17-10-2025 08:00"
+  },
+  {
+    "sensor_id": "S1",
+    "local": "edificio_b",
+    "temperatura": "23,8",
+    "humidade": 47.1,
+    "timestamp": "18-10-2025 13:00"
+  },
+  {
+    "sensor_id": "S07",
+    "local": "EDIFICIO_C",
+    "temperatura": 22.4,
+    "humidade": 62.1,
+    "timestamp": "17-10-2025 11:00"
+  },
+  {
+    "sensor_id": "S2",
+    "local": "edificio_c",
+    "temperatura": 27.0,
+    "humidade": 46.7,
+    "timestamp": "17-10-2025 08:00"
+  },
+  {
+    "sensor_id": "S1",
+    "local": " Edificio_B ",
+    "temperatura": 26.6,
+    "humidade": 48.5,
+    "timestamp": "17-10-2025 08:00"
+  },
+  {
+    "sensor_id": "S2",
+    "local": "edificio_b",
+    "temperatura": 27.6,
+    "humidade": 64.3,
+    "timestamp": "18-10-2025 16:00"
+  },
+  {
+    "sensor_id": "s_5",
+    "local": "EDIFÍCIO_A",
+    "temperatura": 19.6,
+    "humidade": "64.7%",
+    "timestamp": "16-10-2025 12:00"
+  },
+  {
+    "sensor_id": "S04",
+    "local": " Edifício_A ",
+    "temperatura": 23.9,
+    "humidade": 40.4,
+    "timestamp": "18-10-2025 15:00"
+  },
+  {
+    "sensor_id": "S6",
+    "local": "EDIFÍCIO_A",
+    "temperatura": 19.9,
+    "humidade": "57.6%",
+    "timestamp": "16-10-2025 10:00"
+  },
+  {
+    "sensor_id": "s_5",
+    "local": " Edificio_C ",
+    "temperatura": "27,0",
+    "humidade": 64.1,
+    "timestamp": "18-10-2025 13:00"
+  },
+  {
+    "sensor_id": "S07",
+    "local": "Edificio_B",
+    "temperatura": "21,6",
+    "humidade": 35.0,
+    "timestamp": "19-10-2025 11:00"
+  },
+  {
+    "sensor_id": "S03",
+    "local": "Edificio_C",
+    "temperatura": "26,1",
+    "humidade": "37.2%",
+    "timestamp": "18-10-2025 09:00"
+  },
+  {
+    "sensor_id": "S07",
+    "local": "edifício_a",
+    "temperatura": "19,3",
+    "humidade": 53.2,
+    "timestamp": "18-10-2025 16:00"
+  },
+  {
+    "sensor_id": "S07",
+    "local": "Edificio_A",
+    "temperatura": 23.7,
+    "humidade": 50.1,
+    "timestamp": "18-10-2025 12:00"
+  },
+  {
+    "sensor_id": "S1",
+    "local": " Edificio_B ",
+    "temperatura": 18.5,
+    "humidade": "erro",
+    "timestamp": "18-10-2025 09:00"
+  },
+  {
+    "sensor_id": "S07",
+    "local": "edificio_b",
+    "temperatura": "20,1",
+    "humidade": 51.0,
+    "timestamp": "18-10-2025 17:00"
+  },
+  {
+    "sensor_id": "S2",
+    "local": "edifício_a",
+    "temperatura": 23.8,
+    "humidade": 53.1,
+    "timestamp": "19-10-2025 13:00"
+  },
+  {
+    "sensor_id": "s_5",
+    "local": "Edifício_A",
+    "temperatura": 23.5,
+    "humidade": "erro",
+    "timestamp": "16-10-2025 13:00"
+  },
+  {
+    "sensor_id": "S6",
+    "local": "edificio_c",
+    "temperatura": 23.2,
+    "humidade": 59.3,
+    "timestamp": "18-10-2025 12:00"
+  },
+  {
+    "sensor_id": "S03",
+    "local": "Edificio_A",
+    "temperatura": 26.0,
+    "humidade": 37.8,
+    "timestamp": "16-10-2025 08:00"
+  },
+  {
+    "sensor_id": "s_5",
+    "local": "EDIFICIO_C",
+    "temperatura": 20.3,
+    "humidade": "61.4%",
+    "timestamp": "17-10-2025 12:00"
+  },
+  {
+    "sensor_id": "S07",
+    "local": "edificio_c",
+    "temperatura": 26.5,
+    "humidade": 62.8,
+    "timestamp": "16-10-2025 12:00"
+  },
+  {
+    "sensor_id": "S07",
+    "local": "Edifício_A",
+    "temperatura": 20.3,
+    "humidade": 36.0,
+    "timestamp": "19-10-2025 10:00"
+  },
+  {
+    "sensor_id": "s_5",
+    "local": " Edificio_B ",
+    "temperatura": "",
+    "humidade": 51.9,
+    "timestamp": "16-10-2025 08:00"
+  },
+  {
+    "sensor_id": "S04",
+    "local": "EDIFÍCIO_A",
+    "temperatura": 25.3,
+    "humidade": 43.2,
+    "timestamp": "16-10-2025 14:00"
+  },
+  {
+    "sensor_id": "S1",
+    "local": "edificio_c",
+    "temperatura": 26.2,
+    "humidade": 43.1,
+    "timestamp": "17-10-2025 16:00"
+  },
+  {
+    "sensor_id": "S07",
+    "local": "EDIFICIO_B",
+    "temperatura": 22.0,
+    "humidade": 43.8,
+    "timestamp": "17-10-2025 14:00"
+  },
+  {
+    "sensor_id": "S6",
+    "local": " Edificio_C ",
+    "temperatura": 24.3,
+    "humidade": 50.9,
+    "timestamp": "19-10-2025 13:00"
+  },
+  {
+    "sensor_id": "S1",
+    "local": "EDIFÍCIO_A",
+    "temperatura": 25.4,
+    "humidade": 57.9,
+    "timestamp": "19-10-2025 14:00"
+  },
+  {
+    "sensor_id": "S04",
+    "local": " Edificio_B ",
+    "temperatura": 21.6,
+    "humidade": 51.3,
+    "timestamp": "16-10-2025 15:00"
+  },
+  {
+    "sensor_id": "S04",
+    "local": "edificio_b",
+    "temperatura": "25.6 °C",
+    "humidade": 54.9,
+    "timestamp": "16-10-2025 17:00"
+  },
+  {
+    "sensor_id": "S6",
+    "local": "Edificio_C",
+    "temperatura": 26.9,
+    "humidade": 51.9,
+    "timestamp": "17-10-2025 08:00"
+  },
+  {
+    "sensor_id": "s_5",
+    "local": "Edificio_C",
+    "temperatura": 19.6,
+    "humidade": 60.4,
+    "timestamp": "16-10-2025 15:00"
+  },
+  {
+    "sensor_id": "S03",
+    "local": "EDIFÍCIO_A",
+    "temperatura": 20.2,
+    "humidade": 38.2,
+    "timestamp": "17-10-2025 10:00"
+  },
+  {
+    "sensor_id": "s_5",
+    "local": "Edificio_B",
+    "temperatura": "27,9",
+    "humidade": 46.7,
+    "timestamp": "16-10-2025 17:00"
+  },
+  {
+    "sensor_id": "s_5",
+    "local": "Edificio_C",
+    "temperatura": "18,1",
+    "humidade": 37.5,
+    "timestamp": "19-10-2025 15:00"
+  },
+  {
+    "sensor_id": "S2",
+    "local": "Edificio_B",
+    "temperatura": 21.5,
+    "humidade": 40.1,
+    "timestamp": "19-10-2025 16:00"
+  }
+]
